@@ -33,7 +33,7 @@ My research interests center on **the mathematical theory of deep learning**.
 
 **Email:** hyeongryul [at] kaist.ac.kr
 
-<hr class="my-5">
+<hr style="margin: 3.5rem 0;">
 
 ### Education
 
@@ -44,7 +44,7 @@ My research interests center on **the mathematical theory of deep learning**.
 * **Gyeonggi Science High School for the Gifted** *(Mar 2020 – Feb 2023)*  
   High School Diploma
 
-<hr class="my-5">
+<hr style="margin: 3.5rem 0;">
 
 ### Experience
 
@@ -52,7 +52,7 @@ My research interests center on **the mathematical theory of deep learning**.
   Advisor: Prof. Jaehyuk Huh  
   Studied loop and matrix tiling optimization on systolic arrays to maximize processing element (PE) utilization and reduce memory traffic.
 
-<hr class="my-5">
+<hr style="margin: 3.5rem 0;">
 
 ### Awards
 
