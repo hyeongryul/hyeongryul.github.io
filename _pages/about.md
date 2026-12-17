@@ -41,7 +41,7 @@ My research interests center on **the mathematical theory of deep learning**.
   B.S. in Computer Science & Mathematics (Double Major)  
   GPA: 3.95 / 4.3
 
-* **Gyeonggi Science High School** *(Mar 2020 – Feb 2023)*  
+* **Gyeonggi Science High School for the Gifted** *(Mar 2020 – Feb 2023)*  
   High School Diploma
 
 <hr class="my-5">
