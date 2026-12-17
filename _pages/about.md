@@ -31,6 +31,8 @@ I am an undergraduate student at **KAIST**, pursuing a double major in **Compute
 
 My research interests center on **the mathematical theory of deep learning**.
 
+**Email:** `hyeongryul [at] kaist.ac.kr` `hyeongryul.chung [at] kaist.ac.kr`
+
 ---
 
 ### Education
@@ -42,11 +44,15 @@ My research interests center on **the mathematical theory of deep learning**.
 * **Gyeonggi Science High School** *(Mar 2020 – Feb 2023)*  
   High School Diploma
 
+---
+
 ### Experience
 
 * **Undergraduate Research Intern**, CASys Lab, KAIST *(Fall 2025)*  
-  Advisor: Prof. Jaehyuk Huh
+  Advisor: Prof. Jaehyuk Huh  
   Studied loop and matrix tiling optimization on systolic arrays to maximize processing element (PE) utilization and reduce memory traffic.
+
+---
 
 ### Awards
 
