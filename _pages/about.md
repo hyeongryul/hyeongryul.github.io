@@ -27,6 +27,28 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an undergraduate student at **KAIST**, pursuing a double major in **Computer Science** and **Mathematics** (current GPA: 3.95 / 4.3). I am currently serving my mandatory military service in South Korea and am expected to be discharged in August 2027.
+I am an undergraduate student at **KAIST**, pursuing a double major in **Computer Science** and **Mathematics**. I am currently serving my mandatory military service in South Korea and am expected to be discharged in August 2027.
 
 My research interests center on **the mathematical theory of deep learning**.
+
+---
+
+### Education
+
+* **KAIST (Korea Advanced Institute of Science and Technology)** *(Mar 2023 – Present)*  
+  B.S. in Computer Science & Mathematics (Double Major)  
+  GPA: 3.95 / 4.3
+
+* **Gyeonggi Science High School** *(Mar 2020 – Feb 2023)*  
+  High School Diploma
+
+### Experience
+
+* **Undergraduate Research Intern**, CASys Lab, KAIST *(Fall 2025)*  
+  Advisor: Prof. Jaehyuk Huh
+  Studied loop and matrix tiling optimization on systolic arrays to maximize processing element (PE) utilization and reduce memory traffic.
+
+### Awards
+
+* **Gold Prize**, The University Students Mathematics Competition (Division I), Korean Mathematical Society (KMS) *(2025)*
+* **Dean's List**, KAIST *(Fall 2023)*
