@@ -48,7 +48,7 @@ My research interests center on **the mathematical theory of deep learning**.
 
 ### Experience
 
-* **Undergraduate Research Intern**, CASys Lab, KAIST *(Fall 2025)*  
+* **Undergraduate Research Intern**, CASys Lab, KAIST *(Sep 2025 - Dec 2025)*  
   Advisor: Prof. Jaehyuk Huh  
   Studied loop and matrix tiling optimization on systolic arrays to maximize processing element (PE) utilization and reduce memory traffic.
 
